@@ -98,6 +98,8 @@ const About: React.FC = () => {
                   <span className="font-semibold text-light-text">freelancing and my own work</span>, I've built
                   web applications, Android apps, AI-powered systems, and solutions for businesses across
                   artificial intelligence, machine learning, data science, and software development.
+                  I am currently a <span className="font-semibold text-light-text">Research Intern at IIT Guwahati</span>,
+                  working on <span className="font-semibold text-light-text">2D and 3D motion analysis</span>.
                 </p>
                 
                 <p>

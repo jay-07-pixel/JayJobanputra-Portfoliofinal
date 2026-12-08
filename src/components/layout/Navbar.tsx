@@ -24,6 +24,7 @@ const Navbar: React.FC = () => {
     { name: 'About', to: 'about' },
     { name: 'Skills', to: 'skills' },
     { name: 'Education', to: 'education' },
+    { name: 'Experience', to: 'experience' },
     { name: 'Projects', to: 'projects' },
     { name: 'Research', to: 'research' },
     { name: 'Contact', to: 'contact' },
@@ -58,7 +59,7 @@ const Navbar: React.FC = () => {
           </div>
 
           <div className="hidden lg:block">
-            <div className="ml-6 flex items-center space-x-5">
+            <div className="ml-6 flex items-center space-x-4">
               {navLinks.map((link) => (
                 <Link
                   key={link.name}

@@ -19,6 +19,9 @@ const SECTION_MAP: Record<string, string> = {
   about: 'about',
   skills: 'skills',
   education: 'education',
+  experience: 'experience',
+  intern: 'experience',
+  internship: 'experience',
   projects: 'projects',
   research: 'research',
   contact: 'contact',
@@ -32,6 +35,7 @@ const HELP_TEXT = [
   '  about                About Jay',
   '  skills               Technologies I work with',
   '  education            Academic background',
+  '  experience           Research internship',
   '  projects             Freelance & personal projects',
   '  research             Research & publications',
   '  contact              Contact information',
@@ -86,7 +90,7 @@ const Console: React.FC<ConsoleProps> = ({ isVisible, onClose }) => {
     if (!targetId) {
       return [
         `goto: ${sectionKey}: no such section`,
-        'Try: home | about | skills | education | projects | research | contact',
+        'Try: home | about | skills | education | experience | projects | research | contact',
       ];
     }
 
@@ -133,6 +137,7 @@ const Console: React.FC<ConsoleProps> = ({ isVisible, onClose }) => {
         lines = [
           'Jay Jobanputra',
           'B.Tech AI & Data Science student · developer · entrepreneur',
+          'Research Intern — IIT Guwahati (2D and 3D Motion Analysis)',
           'Think it. Build it. Make it real.',
         ];
         break;
@@ -146,6 +151,7 @@ const Console: React.FC<ConsoleProps> = ({ isVisible, onClose }) => {
           'who builds technology that solves real-world problems.',
           'Through freelancing and my own work, I build web apps,',
           'Android apps, AI systems, and solutions for businesses.',
+          'Currently a Research Intern at IIT Guwahati on 2D and 3D motion analysis.',
           '',
           'Every idea starts with a problem. Every solution starts with an idea.',
           '',
@@ -182,6 +188,23 @@ const Console: React.FC<ConsoleProps> = ({ isVisible, onClose }) => {
           '  Shri Sharda English Medium School, Kopargaon · MSBSHSE · 2022 · 91.40%',
           '',
           'Type "goto education" to view this section.',
+        ];
+        break;
+
+      case 'experience':
+      case 'intern':
+      case 'internship':
+        lines = [
+          'Experience',
+          '',
+          '  Research Intern — JBM School of Health Sciences and Technology, IIT Guwahati',
+          '  Sep 2026 – Present · On-site · 6-month term',
+          '',
+          '  2D and 3D Motion Analysis',
+          '  Under Dr. Bhrigu Kumar Lahkar, Assistant Professor',
+          '  Domain: Computer Vision / AI-ML',
+          '',
+          'Type "goto experience" to view this section.',
         ];
         break;
 
@@ -239,7 +262,7 @@ const Console: React.FC<ConsoleProps> = ({ isVisible, onClose }) => {
 
       case 'ls':
         lines = [
-          'home/  about/  skills/  education/  projects/  research/  contact/',
+          'home/  about/  skills/  education/  experience/  projects/  research/  contact/',
         ];
         break;
 
@@ -272,7 +295,7 @@ const Console: React.FC<ConsoleProps> = ({ isVisible, onClose }) => {
       case 'cd': {
         if (!args[0]) {
           isError = true;
-          lines = [`Usage: ${cmd} <section>`, 'Sections: home about skills education projects research contact'];
+          lines = [`Usage: ${cmd} <section>`, 'Sections: home about skills education experience projects research contact'];
         } else {
           const result = navigateTo(args[0].toLowerCase());
           isError = result[0].startsWith('goto:');

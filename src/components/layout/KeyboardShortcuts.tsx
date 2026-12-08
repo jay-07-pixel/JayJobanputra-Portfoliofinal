@@ -13,6 +13,7 @@ const KeyboardShortcuts: React.FC = () => {
     { key: 'a', description: 'Go to About', section: 'about' },
     { key: 's', description: 'Go to Skills', section: 'skills' },
     { key: 'e', description: 'Go to Education', section: 'education' },
+    { key: 'i', description: 'Go to Experience', section: 'experience' },
     { key: 'p', description: 'Go to Projects', section: 'projects' },
     { key: 'r', description: 'Go to Research', section: 'research' },
     { key: 'c', description: 'Go to Contact', section: 'contact' },
@@ -74,6 +75,9 @@ const KeyboardShortcuts: React.FC = () => {
           break;
         case 'e':
           scrollToSection('education');
+          break;
+        case 'i':
+          scrollToSection('experience');
           break;
         case 'p':
           scrollToSection('projects');

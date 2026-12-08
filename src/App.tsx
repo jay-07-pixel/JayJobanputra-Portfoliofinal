@@ -7,6 +7,7 @@ import Hero from './components/sections/Hero';
 import About from './components/sections/About';
 import Skills from './components/sections/Skills';
 import Education from './components/sections/Education';
+import Experience from './components/sections/Experience';
 import Projects from './components/sections/Projects';
 import Research from './components/sections/Research';
 import Contact from './components/sections/Contact';
@@ -197,6 +198,7 @@ const App: React.FC = () => {
               <About />
               <Skills />
               <Education />
+              <Experience />
               <Projects />
               <Research />
               <Contact />
